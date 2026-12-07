@@ -40,15 +40,15 @@
   "events": [
     {
       "color": "special",
-      "strand": "DOC’N ROLL",
+      "strand": "MASSIVE CINEMA",
       "active": true,
-      "eventDate": "2026-10-23",
-      "time": "20:30",
-      "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2884433",
-      "extra": "+ INTRO",
-      "title": "NOFX: 40 YEARS OF F*CKIN’ UP!",
+      "eventDate": "2026-12-10",
+      "time": "20:45",
+      "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3377001",
+      "extra": "PREVIEW",
+      "title": "INK",
       "pinned": false,
-      "rating": "18"
+      "rating": "15"
     },
     {
       "color": "rio-forever",
